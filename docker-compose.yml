@@ -1,0 +1,10 @@
+name: postboy
+services:
+  db:
+    image: postgres:latest   # also, 'postgrest' is different; for a PostgreSQL DB use 'postgres'
+    ports:
+      - "5431:5432"          # PostgreSQL default internal port is 5432
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
